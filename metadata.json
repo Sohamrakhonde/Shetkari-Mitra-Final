@@ -1,0 +1,6 @@
+{
+  "name": "Shetkari Mitra",
+  "description": "Shetkari Mitra helps farmers compare estimated mandi earnings after transport and selling costs across nearby markets.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": []
+}
